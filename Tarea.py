@@ -9,4 +9,4 @@ print(Conjunto_A - Conjunto_B)
 
 print(Conjunto_A.issubset(Conjunto_B)) #Subconjunto?
 
-print(f"La cantidad de elementos del Conjunto A es : " + str(len(Conjunto_A)))
+print("La cantidad de elementos del Conjunto A es : " + str(len(Conjunto_A)))
